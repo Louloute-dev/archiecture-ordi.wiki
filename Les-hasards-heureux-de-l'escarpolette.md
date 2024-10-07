@@ -5,7 +5,7 @@
 ## L'histoire de ce tableau
 
 Ce tableau a été fait en 1767 suite a la demande du baron saint-julien, qui souhaitait réaliser un tableau mettant en se montrant avec sa maitresse.
-"Je désirerois que vous peignissiez madame sur une escarpolette qu’un évêque mettrait en branle. Vous me placerez de façon, moi, que je sois à portée de voir les jambes de cette belle enfant, et mieux même si vous voulez égayer davantage votre tableau..". Le tableau se trouve désormais au musé Wallace Collection à Londres.
+<Je désirerois que vous peignissiez madame sur une escarpolette qu’un évêque mettrait en branle. Vous me placerez de façon, moi, que je sois à portée de voir les jambes de cette belle enfant, et mieux même si vous voulez égayer davantage votre tableau..>. Le tableau se trouve désormais au musé Wallace Collection à Londres.
 
 ## L'analyse de ce tableau 
 
