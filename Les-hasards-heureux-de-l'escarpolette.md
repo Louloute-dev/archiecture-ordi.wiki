@@ -1,7 +1,6 @@
 Les Hasards heureux de l'escarpolette est une scène galante peinte par Jean-Honoré Fragonard, peintre français, 1767 et 1796 et c'est un tableau français.
 
-**L'histoire de ce tableau : **
-
+**L'histoire de ce tableau : ** 
 En 1767, le baron de Saint-Julien souhaite faire réaliser un tableau le mettant en scène en compagnie de sa maîtresse, avec une idée très précise de la scène il disait "Je désirerois que vous peignissiez madame sur une escarpolette qu’un évêque mettrait en branle. Vous me placerez de façon, moi, que je sois à portée de voir les jambes de cette belle enfant, et mieux même si vous voulez égayer davantage votre tableau..".Il approche d’abord le peintre Gabriel-François Doyen qui refuse la commande, la jugeant trop frivole, et qui l’orient vers Jean-Honoré Fragonard, jeune peintre déjà réputé pour traiter les sujets libertins. 
 
 **L'analyse de ce tableau :** 
