@@ -20,5 +20,5 @@ En 1752, à l’âge de 20 ans, il remporte le Grand prix de l’Académie royal
 Dès son retour en France, Fragonard est accueilli comme un peintre confirmé ; il obtient la reconnaissance de la Cour, des commandes publiques et un atelier au Louvre. Il parvient à une aisance financière que les troubles politiques de la fin du siècle n’affecteront guère. Mais Fragonard ne cherche pas, comme Boucher, à mener une carrière officielle : il se consacre délibérément à une clientèle d’amateurs d’art.
 
 Les sources:
-* https://culturezvous.com/analyse-fragonard-hasards-heureux-escarpolette/
-* https://www.rivagedeboheme.fr/pages/arts/peinture-18e-siecle/jean-honore-fragonard.html
+* [culturezvous](https://culturezvous.com/analyse-fragonard-hasards-heureux-escarpolette/)
+* [rivagedeboheme](https://www.rivagedeboheme.fr/pages/arts/peinture-18e-siecle/jean-honore-fragonard.html)
