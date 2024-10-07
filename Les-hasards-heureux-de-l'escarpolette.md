@@ -11,7 +11,7 @@ Au centre du tableau se trouve une jeune femme, maitresse du baron, se balancent
 
 Par hasard le baron est situé au bon endroit, se qui le fait tomber dans les fleurs.![](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-4.jpg)
 
-A droite se trouve le mari trompé, qui pousse sa femme, sans savoir qu'il se fait trompé. A gauche, se trouve Putto représentant l'amour, avec un doigt sur ses lèvres, invitant les spectateurs a garder le secret.
+A droite se trouve le mari trompé, qui pousse sa femme, sans savoir qu'il se fait trompé. A gauche, se trouve Putto représentant l'amour, avec un doigt sur ses lèvres, invitant les spectateurs a garder le secret.![](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-5.jpg)
 
 **Biographie de Jean-Honoré Fragonard :** 
 Né en 1732 a Grasse et mor en 1806 a Paris fut un peintre d'histoire, de genre, et de paysage. Il est l'un des représentant du style rococo. Célèbre pour ses peintures libertines (comme "Le Verrou").
