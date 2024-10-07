@@ -29,6 +29,6 @@ Né en 1732 a Grasse et mort en 1806 a Paris fut un peintre d'histoire, de genre
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3TSKv9vwWpEGFJfr7qhvPsVNoq--OsV13XwYjYAuX4JJCRet)
 
-Les sources:
+**Les sources:**
 * [culturezvous](https://culturezvous.com/analyse-fragonard-hasards-heureux-escarpolette/)
 * [rivagedeboheme](https://www.rivagedeboheme.fr/pages/arts/peinture-18e-siecle/jean-honore-fragonard.html)
