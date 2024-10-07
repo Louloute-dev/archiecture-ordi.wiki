@@ -8,6 +8,7 @@ Ce tableau a été fait en 1767 suite a la demande du baron saint-julien, qui so
 
 **L'analyse de ce tableau :** 
 Au centre du tableau se trouve une jeune femme, maitresse du baron, se balancent sur une balançoire. Elle jette sa chaussure, en montrant ses jambes à son amant (signe erotic).![](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-3.jpg)
+
 Par hasard le baron est situé au bon endroit, se qui le fait tomber dans les fleurs. A droite se trouve le mari trompé, qui pousse sa femme, sans savoir qu'il se fait trompé. A gauche, se trouve Putto représentant l'amour, avec un doigt sur ses lèvres, invitant les spectateurs a garder le secret.
 
 **Biographie de Jean-Honoré Fragonard :** 
