@@ -1,4 +1,4 @@
-_**Les Hasards heureux de l'escarpolette**_ est un tableau Français au style frivole et aux couleurs pastels, peinte par Jean-Honoré Fragonard, peintre français, 1767 et 1796.
+**Les Hasards heureux de l'escarpolette**_ est un tableau Français au style frivole et aux couleurs pastels, peinte par Jean-Honoré Fragonard, peintre français, 1767 et 1796.
 
 ![Les Hasards heureux de l'escarpolette](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette.jpg)
 
@@ -14,7 +14,7 @@ Au centre du tableau se trouve une jeune femme, maitresse du baron, se balancent
 Par hasard le baron est situé au bon endroit, se qui le fait tomber dans les fleurs.![](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-4.jpg)
 
 A droite se trouve le mari trompé, qui pousse sa femme, sans savoir qu'il se fait trompé.
-
+![](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-5.jpg)
  A gauche, se trouve Putto représentant l'amour, avec un doigt sur ses lèvres, invitant les spectateurs a garder le secret.
 !![](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-6.jpg)
 
