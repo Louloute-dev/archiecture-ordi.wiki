@@ -9,7 +9,7 @@ Ce tableau a été fait en 1767 suite a la demande du baron saint-julien, qui so
 
 **L'analyse de ce tableau :** 
 
-Au centre du tableau se trouve une jeune femme, maitresse du baron, se balancent sur une balançoire. Elle jette sa chaussure, en montrant ses jambes à son amant (signe erotic).!
+Au centre du tableau se trouve une jeune femme, maitresse du baron, se balancent sur une balançoire. Elle jette sa chaussure, en montrant ses jambes à son amant (signe érotique).
 
 [](https://v9q2n5w7.rocketcdn.me/wp-content/uploads/2020/12/fragonard-hasards-heureux-escarpolette-3.jpg)
 
