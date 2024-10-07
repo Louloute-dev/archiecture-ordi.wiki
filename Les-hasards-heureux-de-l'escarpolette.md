@@ -20,7 +20,6 @@ A droite se trouve le mari trompé, qui pousse sa femme, sans savoir qu'il se fa
 
 **Biographie de Jean-Honoré Fragonard :** 
 
-***
 Né en 1732 a Grasse et mort en 1806 a Paris fut un peintre d'histoire, de genre, et de paysage. Il est l'un des représentant du style rococo. Célèbre pour ses peintures libertines (comme "Le Verrou").
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx3TSKv9vwWpEGFJfr7qhvPsVNoq--OsV13XwYjYAuX4JJCRet)
@@ -28,10 +27,3 @@ Né en 1732 a Grasse et mort en 1806 a Paris fut un peintre d'histoire, de genre
 Les sources:
 * [culturezvous](https://culturezvous.com/analyse-fragonard-hasards-heureux-escarpolette/)
 * [rivagedeboheme](https://www.rivagedeboheme.fr/pages/arts/peinture-18e-siecle/jean-honore-fragonard.html)
-***
-
-***
-
-***
-
-***
