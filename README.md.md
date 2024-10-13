@@ -1,5 +1,5 @@
 # Le verrou 
-C'est un tableau qui représente une scène intime entre un homme et une femme peint par Jean-Honoré Fragonard en 1777, c'est l'un des tableaux les plus célèbres du peintre. 
+C'est un tableau qui représente une scène intime entre un homme et une femme peint par Jean-Honoré Fragonard en 1773, c'est l'un des tableaux les plus célèbres du peintre. 
 
 ![App Platform](https://github.com/user-attachments/assets/c8bc27cc-0a1d-4199-9465-be4ea5493818)
 
@@ -9,6 +9,7 @@ Ce tableau a été commandé en 1773 par Louis-Gabriel Véri-Raionard. Cette toi
 # Analyse du tableau 
 La pièce maitresse de ce tableau est un homme en sous-vetements ferme le verrou d'une chambre tenant une belle jeune femme dans ses bras qui essaye d'éviter ses baisers tout en reculant. Mais en vain, parce que il est plus fort et la porte est déjà scellée. 
 Le tableau présente une diagonale constitut par des mouvements de corps, seulement cette zone qui éclairée dans une chambre sombre. En effet, cette diagonale met l'accent sur le verrou de la porte, le coin du lit et une pomme qui symbolisent le verrou poussé et le lit défait annoncent les mouvements du couple "c'est comme croquer la pomme du péché".
+>Le Verrou de Fragonard raconte une histoire intemporelle, celle d’une conquête amoureuse et des ébats qui s’ensuivent. 
 
 ![App Platform](https://github.com/user-attachments/assets/46ff36cf-ecfe-4104-9dd9-9af5d3463068)
 
@@ -25,9 +26,9 @@ Jean-Honoré Fragonard est né en 1732 à Grasse et est mort en 1806 a Paris. Il
 | Jean-Honoré Fragonard | 1777 | Un tableau montre une relation intime entre un homme et une femme |
 
 # Les sources 
+- [ ] [L'histoire par l'image](https://histoire-image.org/etudes/verrou)
+- [ ] [panorama del art](https://panoramadelart.com/analyse/le-verrou)
 
-[L'histoire par l'image](https://histoire-image.org/etudes/verrou)
-
-Fait par:
-
-Sinda AMARA Lou DECAMPS
+**Fait par:**
+* Sinda AMARA
+* Lou DECAMPS
