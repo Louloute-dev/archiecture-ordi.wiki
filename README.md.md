@@ -1,5 +1,5 @@
 # Le verrou 
-C'est un tableau qui représente une scène intime entre un homme et une femme peint par Jean-Honoré Fragonard en 1773, c'est l'un des tableaux les plus célèbres du peintre. 
+C'est un tableau qui représente une scène intime entre un homme et une femme peint par [Jean-Honoré Fragonard](https://fr.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard) en 1773, c'est l'un des tableaux les plus célèbres du peintre. 
 
 ![App Platform](https://github.com/user-attachments/assets/c8bc27cc-0a1d-4199-9465-be4ea5493818)
 
@@ -14,7 +14,7 @@ Le tableau présente une diagonale constitut par des mouvements de corps, seulem
 ![App Platform](https://github.com/user-attachments/assets/46ff36cf-ecfe-4104-9dd9-9af5d3463068)
 
 # Biographie Du Peintre 
-Jean-Honoré Fragonard est né en 1732 à Grasse et est mort en 1806 a Paris. Il est l'un des représentant du style rococo particulierement connu pour ses peintures libertine tel que "Les Hasards heureux de l’Escarpolette".
+[Jean-Honoré Fragonard](https://fr.wikipedia.org/wiki/Jean-Honor%C3%A9_Fragonard) est né en 1732 à Grasse et est mort en 1806 a Paris. Il est l'un des représentant du style rococo particulierement connu pour ses peintures libertine tel que "Les Hasards heureux de l’Escarpolette".
 
 ![App Platform](https://github.com/user-attachments/assets/0d4c6e11-ee88-48ce-abae-8ff459ee9c82)
 
