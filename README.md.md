@@ -1,20 +1,29 @@
-Les Hasards Heureux de l'Escarpolette
-Ce tableau libertin peint par Jean-Honoré Fragonard en 1767 est devenue un symbole du movement Rococo.
+# Le verrou 
+C'est un tableau qui représente une scène intime entre un homme et une femme peint par Jean-Honoré Fragonard en 1777, c'est l'un des tableaux les plus célèbres du peintre. 
 
-L'Histoire du Tableau
-Réalisé en 1767 par Jean-Honoré Fragonard suite a la demande du baron Saint-Julien, ce tableau represente le barron et ca maitresse. "Je désirerois que vous peignissiez madame sur une escarpolette qu’un évêque mettrait en branle. Vous me placerez de façon, moi, que je sois à portée de voir les jambes de cette belle enfant, et mieux même si vous voulez égayer davantage votre tableau..". Ce tableau est maintenant au musé Wallace Collection à Londres.
+![App Platform](https://github.com/user-attachments/assets/c8bc27cc-0a1d-4199-9465-be4ea5493818)
 
-L'analyse du Tableau:
-La piece maitresse du tableau est une jeune femme, maitresse du baron, se balanceant sur une balançoire. Tout en montrant ses jambe élégamment, elle jette sa chaussure.
-Le baron se situant juste en dessous, tombe dans les fleurs.
-Dans l'ombre, a droite, se trouve le mari, poussant sa femme, ne se doutant pas qu'il se fait tromper.
-A gauche se situe Putto, representant l'amour, invitant le spectateur a garder le silence en mettant un doigt à ses lèvres.
+# L'histoire du tableau 
+Ce tableau a été commandé en 1773 par Louis-Gabriel Véri-Raionard. Cette toile érotique qui paraît légère, montre l'état d'esprit de la France à la veille des lumières.
 
-Biographie Du Peintre
-Jean-Honoré Fragonard est né en 1732 à Grasse et est mort en 1806 a Paris. Il est l'un des représentant du style rococo particulierement connu pour ses peintures libertine (tel que "Le Verrou").
+# Analyse du tableau 
+La pièce maitresse de ce tableau est un homme en sous-vetements ferme le verrou d'une chambre tenant une belle jeune femme dans ses bras qui essaye d'éviter ses baisers tout en reculant. Mais en vain, parce que il est plus fort et la porte est déjà scellée. 
+Le tableau présente une diagonale constitut par des mouvements de corps, seulement cette zone qui éclairée dans une chambre sombre. En effet, cette diagonale met l'accent sur le verrou de la porte, le coin du lit et une pomme qui symbolisent le verrou poussé et le lit défait annoncent les mouvements du couple "c'est comme croquer la pomme du péché".
 
-Conclusion
+![App Platform](https://github.com/user-attachments/assets/46ff36cf-ecfe-4104-9dd9-9af5d3463068)
 
-Les sources
-Culturezvous
-rivagedeboheme
+# Biographie Du Peintre 
+Jean-Honoré Fragonard est né en 1732 à Grasse et est mort en 1806 a Paris. Il est l'un des représentant du style rococo particulierement connu pour ses peintures libertine tel que "Les Hasards heureux de l’Escarpolette".
+
+![App Platform](https://github.com/user-attachments/assets/0d4c6e11-ee88-48ce-abae-8ff459ee9c82)
+
+
+# Conclusion
+
+| Peintre | Date | Description du tableau |
+| ------- | ---- | ---------------------- |
+| Jean-Honoré Fragonard | 1777 | Un tableau montre une relation intime entre un homme et une femme |
+
+# Les sources 
+
+https://histoire-image.org/etudes/verrou
