@@ -26,4 +26,4 @@ Jean-Honoré Fragonard est né en 1732 à Grasse et est mort en 1806 a Paris. Il
 
 # Les sources 
 
-https://histoire-image.org/etudes/verrou
+[L'histoire par l'image](https://histoire-image.org/etudes/verrou)
